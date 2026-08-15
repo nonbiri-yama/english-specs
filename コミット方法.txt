@@ -1,0 +1,87 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\polys> cd C:\home\github\nonbiri-yama
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> .\gitpush.ps1 "初版"
+.\gitpush.ps1 : このシステムではスクリプトの実行が無効になっているため、ファイル C:\home\github\nonbiri-yama\gitpush.ps
+1 を読み込むことができません。詳細については、「about_Execution_Policies」(https://go.microsoft.com/fwlink/?LinkID=1351
+70) を参照してください。
+発生場所 行:1 文字:1
++ .\gitpush.ps1 "初版"
++ ~~~~~~~~~~~~~
+    + CategoryInfo          : セキュリティ エラー: (: ) []、PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> .\gitpush.ps1 "初版"
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> git ^C
+PS C:\home\github\nonbiri-yama> ls
+
+
+    ディレクトリ: C:\home\github\nonbiri-yama
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2026/08/11     20:32                english-specs
+-a----        2026/08/11     20:35             95 gitpush.ps1
+
+
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> git init
+Initialized empty Git repository in C:/home/github/nonbiri-yama/.git/
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> git add .
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/01_overview.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/02_notation.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/03_data_types.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/04_verbs.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/05_control.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/06_existence.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/07_extensions.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/08_vocabulary.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'english-specs/Eng_ms1st_spec/09_changelog.md', LF will be replaced by CRLF the next time Git touches it
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> .\gitpush.ps1 "初版"
+[master (root-commit) 889e75c] 初版
+ 10 files changed, 2363 insertions(+)
+ create mode 100644 english-specs/Eng_ms1st_spec/01_overview.md
+ create mode 100644 english-specs/Eng_ms1st_spec/02_notation.md
+ create mode 100644 english-specs/Eng_ms1st_spec/03_data_types.md
+ create mode 100644 english-specs/Eng_ms1st_spec/04_verbs.md
+ create mode 100644 english-specs/Eng_ms1st_spec/05_control.md
+ create mode 100644 english-specs/Eng_ms1st_spec/06_existence.md
+ create mode 100644 english-specs/Eng_ms1st_spec/07_extensions.md
+ create mode 100644 english-specs/Eng_ms1st_spec/08_vocabulary.md
+ create mode 100644 english-specs/Eng_ms1st_spec/09_changelog.md
+ create mode 100644 gitpush.ps1
+error: src refspec main does not match any
+error: failed to push some refs to 'origin'
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> git branch -M main
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> git remote add origin https://github.com/nonbiri-yama/english-specs.git
+PS C:\home\github\nonbiri-yama>
+PS C:\home\github\nonbiri-yama> .\gitpush.ps1 "初版"
+On branch main
+nothing to commit, working tree clean
+Enumerating objects: 14, done.
+Counting objects: 100% (14/14), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (13/13), done.
+Writing objects: 100% (14/14), 71.89 KiB | 5.53 MiB/s, done.
+Total 14 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/nonbiri-yama/english-specs.git
+ * [new branch]      main -> main
+PS C:\home\github\nonbiri-yama>
